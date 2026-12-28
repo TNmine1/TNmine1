@@ -1,9 +1,13 @@
-<!--- - 👋 Hi, I’m @TNmine1
-- 👀 I’m interested in discovering and learning something news
-- 🌱 I’m currently learning in high school
-- 💞️ I’m looking to collaborate on internet to learning coding
-- 📫 How to reach me: You can sent mail: anhtq120@gmail.com
+# Real name: Tran Quang Anh
 
-TNmine1/TNmine1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Languages and tools:
+- **Languages**: Python, C/C++, JavaScript, TypeScript
+- **Frameworks**: VirtualBox, Docker, VScode, React, Nodej
+- **OS**: Window, Ubuntu, Android
+- **AI**: Antigravity + custom clients
+- Can work with other popular languages, frameworks like Rust, HTML, CSS, Workbench, Cloudflare (still learning)
+
+## NEVER COMMIT by VIBE CODE
+
+## Contacts:
+Check my profile
