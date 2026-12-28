@@ -7,7 +7,4 @@
 - **AI**: Antigravity + custom clients
 - Can work with other popular languages, frameworks like Rust, HTML, CSS, Workbench, Cloudflare (still learning)
 
-## NEVER COMMIT by VIBE CODE
-
-## Contacts:
-Check my profile
+### NEVER COMMIT using VIBE CODE
